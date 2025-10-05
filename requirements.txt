@@ -1,0 +1,4 @@
+openai>=1.51.0
+# Only needed for API mode:
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0

@@ -1,35 +1,15 @@
-# AI Code Review Bot
+# AI Code Review Bot | Archive guide
 
-## Elevator pitch
-Bring a senior reviewer into every pull request. This GitHub Action uses ChatGPT to review your diffs, flagging bugs, style issues and security risks so you can merge confidently without burning time.
+**2025 engineering example**
 
-## Usage
-1. Copy `.github/workflows/ai_code_review.yml` into your repository.
-2. Set the required secret `OPENAI_API_KEY` in your repository settings.
-3. Tune the `model`, `temperature` and `prompt` variables in the workflow file.
-4. Open a pull request; the bot will automatically post comments on your code diff.
+The Python review script collects a code diff, requests model feedback and includes a function for posting a comment to a pull request.
 
-## Architecture
-- Collect the diff from the GitHub API.
-- Send the diff and configurable prompt to ChatGPT.
-- Parse the response and post review comments back to the PR.
-- Modular: prompts and models can be swapped or extended.
+## What to inspect
 
-![Diagram](./assets/diagram.png)
+Inspect [the review script](../ai_code_review_bot/review.py) and [configuration checks](../ai_code_review_bot/tests/test_config.py). The repository’s Conda workflow is separate from review automation. The script can send code to an external provider and publish comments. Use only authorized material and a controlled test setting.
 
-## Results & ROI
-- **3× faster reviews** — evidence: Integration tests & user feedback
-- **30+ issues prevented** — evidence: CI error logs
-- **85% style compliance** — evidence: Linting reports
+## Interpretation
 
-## Part of the Operator Meta Portfolio
-- [Job Offer Factory](../job_offer_factory_autorun/OPERATOR_README.md)
-- [Onboarding Assistant](../Onboarding_Assistant/OPERATOR_README.md)
-- [Lexvion Compliance Engine](../lexvion/OPERATOR_README.md)
-- [Lexvion Trading Bot](../lexvion_trading_bot_full_auto/OPERATOR_README.md)
-- [Operators Leadscore API](../operators-leadscore-api/OPERATOR_README.md)
-- [Operator Metrics Dashboard](../operator_metrics_dashboard/OPERATOR_README.md)
-- [Meta Portfolio](../meta_portfolio/README.md)
+The included tests check configuration and file presence. No review-time benchmark, defect prevention count or style-compliance measurement is established here.
 
-## Operator principles
-Automation first, modularity, operator focus and compounding learning.
+[Project overview](../README.md) · [Evidence notes](proof_of_roi.md) · [Portfolio](https://github.com/Bigmannot23/meta_portfolio)

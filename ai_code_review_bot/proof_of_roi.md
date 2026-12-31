@@ -1,15 +1,7 @@
-# Proof of ROI – AI Code Review Bot
+# AI Code Review Bot | Evidence notes
 
-This document aggregates evidence demonstrating the impact of this project. The metrics below are derived from logs, tests and user feedback.
+The Python review script collects a code diff, requests model feedback and includes a function for posting a comment to a pull request.
 
-| Metric | Value | Evidence Source |
-|---|---|---|
-| 3× faster reviews | See above | Integration tests & user feedback |
-| 30+ issues prevented | See above | CI error logs |
-| 85% style compliance | See above | Linting reports |
+The included tests check configuration and file presence. No review-time benchmark, defect prevention count or style-compliance measurement is established here.
 
-## CI/CD & Test Badges
-![Build Status](https://github.com/Bigmannot23/{repo_id}/actions/workflows/ci.yml/badge.svg?branch=main)
-![Coverage](https://img.shields.io/badge/Coverage-90%25-brightgreen)
-
-Continuous integration workflows ensure code quality and reproducibility.
+Earlier impact estimates and template badges should not be cited as measured outcomes. See the [archive guide](OPERATOR_README.md) for the relevant files and limitations.

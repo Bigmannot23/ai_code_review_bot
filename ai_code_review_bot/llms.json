@@ -1,20 +1,14 @@
 {
   "name": "AI Code Review Bot",
-  "description": "Bring a senior reviewer into every pull request. This GitHub Action uses ChatGPT to review your diffs, flagging bugs, style issues and security risks so you can merge confidently without burning time.",
+  "description": "Archived 2025 prototype. The Python review script collects a code diff, requests model feedback and includes a function for posting a comment to a pull request. The included tests check configuration and file presence. No review-time benchmark, defect prevention count or style-compliance measurement is established here.",
   "usage": [
-    "Copy `.github/workflows/ai_code_review.yml` into your repository.",
-    "Set the required secret `OPENAI_API_KEY` in your repository settings.",
-    "Tune the `model`, `temperature` and `prompt` variables in the workflow file.",
-    "Open a pull request; the bot will automatically post comments on your code diff."
+    "Inspect the review script and configuration checks. The repository’s Conda workflow is separate from review automation. The script can send code to an external provider and publish comments. Use only authorized material and a controlled test setting."
   ],
   "architecture": [
-    "Collect the diff from the GitHub API.",
-    "Send the diff and configurable prompt to ChatGPT.",
-    "Parse the response and post review comments back to the PR.",
-    "Modular: prompts and models can be swapped or extended."
+    "AI-assisted code review"
   ],
-  "inputs": "Project-specific inputs (see usage)",
-  "outputs": "Project-specific outputs (see usage)",
+  "inputs": "A source code diff",
+  "outputs": "Draft review feedback or a pull request comment",
   "tags": [
     "ai",
     "code",
